@@ -1,0 +1,40 @@
+/* Dashboard custom styles */
+.dashboard-option {
+    border-radius: 18px;
+    transition: transform 0.1s, box-shadow 0.1s;
+    cursor: pointer;
+}
+.dashboard-option:hover {
+    transform: translateY(-5px) scale(1.04);
+    box-shadow: 0 6px 18px #0002;
+}
+.dashboard-icon {
+    margin-bottom: 10px;
+}
+/* Verde pastel del logo UNIR (aprox #3bb18b) */
+.bg-unir {
+    background: #3bb18b !important;
+    color: #fff !important;
+}
+.bg-unir-soft {
+    background: #e3f7f1 !important;
+    color: #3bb18b !important;
+}
+/* Amarillo pastel */
+.bg-yellow-soft {
+    background: #fff9e3 !important;
+    color: #bfa600 !important;
+}
+/* Naranja pastel para proveedores */
+.bg-warning-soft {
+    background: #fff3cd !important;
+    color: #856404 !important;
+}
+/* Azul pastel */
+.bg-blue-soft {
+    background: #e3f0ff !important;
+    color: #2a6ec9 !important;
+}
+.logout {
+    background: #f8d6e0 !important;
+}

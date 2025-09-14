@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vista Empleados</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/empleados.css">
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <div class="text-center mb-5">
+      <img src="../assets/img/logo.jpg" style="width: 185px;" alt="logo">
+    </div>
+    <div class="text-center d-flex justify-content-center mb-4">
+      <h3 class="text-center mb-4">Bienvenido</h3>&nbsp;<h3 style="color: #3bb18b;">Empleado</h3>
+    </div>
+    <p class="text-center mb-4">Estas son tus tareas asignadas</p>
+    <ul class="nav nav-tabs mb-3" id="tabsGestion" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="tab-admin" data-bs-toggle="tab" data-bs-target="#tab-pane-admin" type="button" role="tab">Administrativa</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-operativa" data-bs-toggle="tab" data-bs-target="#tab-pane-operativa" type="button" role="tab">Operativa</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-contable" data-bs-toggle="tab" data-bs-target="#tab-pane-contable" type="button" role="tab">Contable</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-convivencia" data-bs-toggle="tab" data-bs-target="#tab-pane-convivencia" type="button" role="tab">Convivencia</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="tab-sst" data-bs-toggle="tab" data-bs-target="#tab-pane-sst" type="button" role="tab">SST</button>
+      </li>
+    </ul>
+    <div class="tab-content" id="tabContentGestion">
+      <div class="tab-pane fade show active" id="tab-pane-admin" role="tabpanel">
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle bg-white" id="tablaAdmin"></table>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-pane-operativa" role="tabpanel">
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle bg-white" id="tablaOperativa"></table>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-pane-contable" role="tabpanel">
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle bg-white" id="tablaContable"></table>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-pane-convivencia" role="tabpanel">
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle bg-white" id="tablaConvivencia"></table>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="tab-pane-sst" role="tabpanel">
+        <div class="table-responsive">
+          <table class="table table-bordered table-hover align-middle bg-white" id="tablaSst"></table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal Detalle Tarea -->
+  <div class="modal fade" id="modalDetalleTarea" tabindex="-1" aria-labelledby="modalDetalleTareaLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalDetalleTareaLabel">Detalle de la Tarea</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Gestión:</strong> <span id="detalleGestion"></span></p>
+          <p><strong>Dependencia:</strong> <span id="detalleDependencia"></span></p>
+          <p><strong>AZ/Libro:</strong> <span id="detalleAz"></span></p>
+          <p><strong>Contenido:</strong> <span id="detalleContenido"></span></p>
+          <p><strong>Tipo:</strong> <span id="detalleTipo"></span></p>
+          <p><strong>Descripción:</strong> <span id="detalleDescripcion"></span></p>
+          <p><strong>Periodo:</strong> <span id="detallePeriodo"></span></p>
+          <p><strong>Estado:</strong> <span id="detalleEstado"></span></p>
+          <p><strong>Fecha inicio:</strong> <span id="detalleFechaInicio"></span></p>
+          <p><strong>Fecha fin:</strong> <span id="detalleFechaFin"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/empleados.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</body>
+</html>

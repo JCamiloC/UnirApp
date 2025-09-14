@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Tareas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/gestion-tareas.css">
+</head>
+<body class="bg-light">
+    <div class="container py-4">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <button class="btn btn-outline-secondary" id="btnAtras"><i class="fas fa-arrow-left"></i> Atrás</button>
+            <h3 class="mb-0">Gestión de Tareas</h3>
+            <button class="btn btn-success" id="btnNuevaTarea"><i class="fas fa-plus"></i> Nueva tarea</button>
+        </div>
+        <div class="table-responsive">
+            <table class="table table-bordered table-hover align-middle bg-white" id="tablaTareas">
+                <thead class="table-light">
+                    <tr>
+                        <th>Gestión</th>
+                        <th>Dependencia</th>
+                        <th>Descripción</th>
+                        <th>Acción</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- JS llenará las filas -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <!-- Modal Nueva/Editar Tarea -->
+    <div class="modal fade" id="modalTarea" tabindex="-1" aria-labelledby="modalTareaLabel" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="modalTareaLabel">Nueva Tarea</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <form id="formTarea">
+              <div class="mb-3">
+                <label class="form-label">Gestión</label>
+                <select class="form-select" name="gestion" required></select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Dependencia</label>
+                <select class="form-select" name="dependencia" required></select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">AZ/Libro</label>
+                <input type="text" class="form-control" name="az" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Contenido</label>
+                <select class="form-select" name="contenido" required></select>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Tipo</label>
+                <input type="text" class="form-control" name="tipo" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Descripción de la actividad</label>
+                <textarea class="form-control" name="descripcion" required></textarea>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Periodo</label>
+                <input type="text" class="form-control" name="periodo" required>
+              </div>
+              <div class="mb-3">
+                <label class="form-label">Estado</label>
+                <select class="form-select" name="estado" required>
+                  <option value="Activo">Activo</option>
+                  <option value="Inactivo">Inactivo</option>
+                </select>
+              </div>
+              <div class="text-end">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/gestion-tareas.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</body>
+</html>

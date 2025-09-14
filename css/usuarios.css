@@ -1,0 +1,13 @@
+/* Estilos personalizados para usuarios */
+.table thead th {
+    background: #e3f0ff;
+    color: #2a6ec9;
+}
+.btn-success {
+    background: #3bb18b;
+    border-color: #3bb18b;
+}
+.btn-success:hover {
+    background: #319a77;
+    border-color: #319a77;
+}

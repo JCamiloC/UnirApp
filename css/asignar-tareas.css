@@ -1,0 +1,7 @@
+/* Estilos personalizados para Asignar Tareas */
+#previewTarea .card-header {
+  font-size: 1.1rem;
+}
+#previewTarea .card-body p {
+  margin-bottom: 0.5rem;
+}

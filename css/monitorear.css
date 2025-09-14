@@ -1,0 +1,4 @@
+/* Colores para monitoreo de tareas */
+.fila-roja td { background: #ffe3e3 !important; }
+.fila-amarilla td { background: #fffbe3 !important; }
+.fila-verde td { background: #e3ffe3 !important; }

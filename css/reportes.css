@@ -1,0 +1,7 @@
+/* Colores pastel para gestiones */
+.gestion-administrativa td { background: #e3f7f1 !important; }
+.gestion-operativa td { background: #e3f7ff !important; }
+.gestion-contable td { background: #fae8cc !important; }
+.gestion-convivencia td { background: #f8e3f7 !important; }
+.gestion-sst td { background: #f8f3e3 !important; }
+.bg-yellow-soft { background: #fff9e3 !important; }

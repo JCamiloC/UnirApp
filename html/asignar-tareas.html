@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asignar Tareas</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/asignar-tareas.css">
+</head>
+<body class="bg-light">
+  <div class="container py-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <button class="btn btn-outline-secondary" id="btnAtras"><i class="fas fa-arrow-left"></i> Atrás</button>
+      <h3 class="mb-0">Asignar Tareas</h3>
+      <div></div>
+    </div>
+    <form id="formAsignarTarea">
+      <div class="row g-3 mb-3">
+        <div class="col-md-6">
+          <label class="form-label">Seleccione empleado</label>
+          <select class="form-select" id="selectEmpleado" required></select>
+        </div>
+        <div class="col-md-6">
+          <label class="form-label">Seleccione tarea</label>
+          <select class="form-select" id="selectTarea" required></select>
+        </div>
+      </div>
+      <div class="row g-3 align-items-end mb-3">
+        <div class="col-md-3">
+          <label class="form-label">Fecha inicio</label>
+          <input type="date" class="form-control" id="fechaInicio" required>
+        </div>
+        <div class="col-md-3">
+          <label class="form-label">Fecha fin</label>
+          <input type="date" class="form-control" id="fechaFin" required>
+        </div>
+        <div class="col-md-3 d-flex align-items-end">
+          <button type="submit" class="btn btn-success w-100" id="btnAsignar">Asignar tarea</button>
+        </div>
+      </div>
+    </form>
+    <div class="card mt-4" id="previewTarea" style="display:none;">
+      <div class="card-header bg-primary text-white">
+        <span id="previewTitulo"></span>
+      </div>
+      <div class="card-body">
+        <p><strong>Gestión:</strong> <span id="previewGestion"></span></p>
+        <p><strong>Dependencia:</strong> <span id="previewDependencia"></span></p>
+        <p><strong>AZ/Libro:</strong> <span id="previewAz"></span></p>
+        <p><strong>Contenido:</strong> <span id="previewContenido"></span></p>
+        <p><strong>Tipo:</strong> <span id="previewTipo"></span></p>
+        <p><strong>Descripción:</strong> <span id="previewDescripcion"></span></p>
+        <p><strong>Periodo:</strong> <span id="previewPeriodo"></span></p>
+        <p><strong>Estado:</strong> <span id="previewEstado"></span></p>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../js/asignar-tareas.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+</body>
+</html>
